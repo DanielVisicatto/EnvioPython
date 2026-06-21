@@ -1,0 +1,21 @@
+# Pastas e arquivos que NUNCA devem ser versionados
+src/files/
+src/__pycache__/
+src/logs/
+
+# Arquivos de configuração pessoal (descomente se quiser esconder completamente)
+# src/config_mensagens.py
+
+# Ambiente Python
+venv/
+.venv/
+*.pyc
+*.pyo
+
+# Perfil do Chrome usado pelo script
+C:\WhatsAppProfile/
+chromedriver.log
+
+# IDE
+.vscode/
+.idea/
